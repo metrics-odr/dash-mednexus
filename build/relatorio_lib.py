@@ -72,7 +72,7 @@ def in_range(row_date: str | None, start: date, end: date) -> bool:
 
 
 def agg(meta: list[dict], leads: list[dict], start: date, end: date, camp: str | None = None,
-        adset: str | None = None, ad: str | None = None) -> dict:
+        adset: str | None = None, ad: str | None = None, sales: list[dict] | None = None) -> dict:
     def keep(r):
         if not in_range(r["d"], start, end):
             return False
@@ -91,11 +91,19 @@ def agg(meta: list[dict], leads: list[dict], start: date, end: date, camp: str |
     clicks = sum(r["cl"] for r in m)
     n_leads = len(l)
     n_mqls = sum(r["q"] for r in l)
-    return {"spend": spend, "impr": impr, "clicks": clicks, "leads": n_leads, "mqls": n_mqls}
+    # Vendas (aba New Subscriptions cruzada por telefone em build.py → sales[]).
+    # Mesma data/atribuição que a dashboard usa: data REAL da compra, anúncio da
+    # 1ª conversa do telefone. `sales=None` (chamadas antigas) => vendas zeradas.
+    s_ = [r for r in (sales or []) if keep(r)]
+    return {"spend": spend, "impr": impr, "clicks": clicks, "leads": n_leads, "mqls": n_mqls,
+            "vendas": sum(r["vendas"] for r in s_),
+            "fat": sum(r["fat"] for r in s_),
+            "receita": sum(r["receita"] for r in s_)}
 
 
 def derived(a: dict) -> dict:
     spend, impr, clicks, leads, mqls = a["spend"], a["impr"], a["clicks"], a["leads"], a["mqls"]
+    vendas, fat, receita = a.get("vendas", 0), a.get("fat", 0.0), a.get("receita", 0.0)
     return {
         "cpm": (spend / impr * 1000) if impr else None,
         "ctr": (clicks / impr) if impr else None,
@@ -103,6 +111,13 @@ def derived(a: dict) -> dict:
         "convform": (leads / clicks) if clicks else None,
         "txmql": (mqls / leads) if leads else None,
         "cpmql": (spend / mqls) if mqls else None,
+        # Mesmas fórmulas do app.js (salesOf): CAC = gasto/vendas; ROAS = fat/gasto
+        # (roas_receita = receita/gasto); ticket = fat/vendas; ConvMQL = vendas/MQLs.
+        "cac": (spend / vendas) if vendas else None,
+        "roas": (fat / spend) if (vendas and spend) else None,
+        "roas_receita": (receita / spend) if (vendas and spend) else None,
+        "ticket": (fat / vendas) if vendas else None,
+        "convmql": (vendas / mqls) if (vendas and mqls) else None,
         **a,
     }
 
@@ -163,7 +178,7 @@ def compare(cur: dict, prev: dict | None) -> dict:
     `material=True` quando a variação passa os limiares mínimos — evita
     listar oscilações irrelevantes como se fossem alerta (regra §7)."""
     metrics = ["spend", "impr", "clicks", "leads", "mqls", "cpm", "ctr", "cpl",
-               "convform", "txmql", "cpmql"]
+               "convform", "txmql", "cpmql", "vendas", "fat", "cac", "roas"]
     out = {}
     for m in metrics:
         cv, pv = cur.get(m), (prev or {}).get(m)
@@ -174,7 +189,7 @@ def compare(cur: dict, prev: dict | None) -> dict:
             row["delta_pct"] = round((cv - pv) / pv, 4) if pv else None
             if m in RATE_METRICS:
                 row["delta_pp"] = round((cv - pv) * 100, 2)
-            higher_is_better = m not in ("spend", "cpm", "cpl", "cpmql")
+            higher_is_better = m not in ("spend", "cpm", "cpl", "cpmql", "cac")
             if abs(cv - pv) < 1e-9:
                 row["direcao"] = "estavel"
             else:
@@ -242,8 +257,16 @@ def funnel_health(cur: dict, baseline: dict, meta_cpmql, meta_cac,
     else:
         sub["qualificacao"] = None
 
-    # Vendas: sem fonte comercial (agendamentos/reuniões/vendas) conectada.
-    sub["vendas"] = None
+    # Vendas: CAC vs. meta (se definida) ou vs. baseline da conta. Sem venda no
+    # período (ou sem baseline) fica None — nunca vira nota 0.
+    if cur.get("cac") is not None:
+        ref_cac = meta_cac if meta_cac is not None else baseline.get("cac")
+        if ref_cac:
+            sub["vendas"] = round(_clamp(10 - ((cur["cac"] - ref_cac) / ref_cac) * 10), 1)
+        else:
+            sub["vendas"] = None
+    else:
+        sub["vendas"] = None
 
     # Consistência: quanto a Tx-MQL varia entre as janelas de amostra (7/14/30d)
     # — baixa variação = leitura mais confiável entre janelas.

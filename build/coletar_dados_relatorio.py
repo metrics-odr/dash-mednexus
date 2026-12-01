@@ -32,20 +32,22 @@ from relatorio_lib import (
 )
 
 
-def daily_series(meta: list[dict], leads: list[dict], start, end, camp=None, adset=None, ad=None) -> list[dict]:
+def daily_series(meta: list[dict], leads: list[dict], start, end, camp=None, adset=None, ad=None,
+                 sales: list[dict] | None = None) -> list[dict]:
     """Uma linha por dia (spend/leads/mqls + derivadas) — dá ao Claude a base
     pra enxergar tendência (ex.: CPM subindo/Tx-MQL caindo N dias seguidos)."""
     out = []
     cur = start
     while cur <= end:
-        a = derived(agg(meta, leads, cur, cur, camp=camp, adset=adset, ad=ad))
-        if a["spend"] or a["leads"]:
+        a = derived(agg(meta, leads, cur, cur, camp=camp, adset=adset, ad=ad, sales=sales))
+        if a["spend"] or a["leads"] or a["vendas"]:
             out.append({
                 "d": cur.strftime("%Y-%m-%d"),
                 "spend": round(a["spend"], 2), "impr": a["impr"], "clicks": a["clicks"],
                 "leads": a["leads"], "mqls": a["mqls"],
                 "cpm": _r(a["cpm"]), "ctr": _r(a["ctr"], 4), "cpl": _r(a["cpl"]),
                 "txmql": _r(a["txmql"], 4), "cpmql": _r(a["cpmql"]),
+                "vendas": a["vendas"], "fat": _r(a["fat"]), "cac": _r(a["cac"]),
             })
         cur += timedelta(days=1)
     return out
@@ -61,10 +63,15 @@ def totais_dict(a: dict) -> dict:
         "leads": a["leads"], "mqls": a["mqls"],
         "cpm": _r(a["cpm"]), "ctr": _r(a["ctr"], 4), "cpl": _r(a["cpl"]),
         "convform": _r(a["convform"], 4), "txmql": _r(a["txmql"], 4), "cpmql": _r(a["cpmql"]),
+        # Vendas/CAC/ROAS (aba New Subscriptions × Conversas) — iguais às colunas da dash.
+        "vendas": a.get("vendas", 0), "fat": _r(a.get("fat", 0.0)), "receita": _r(a.get("receita", 0.0)),
+        "cac": _r(a.get("cac")), "roas": _r(a.get("roas")), "roas_receita": _r(a.get("roas_receita")),
+        "ticket": _r(a.get("ticket")), "convmql": _r(a.get("convmql"), 4),
     }
 
 
-def breakdown(meta: list[dict], leads: list[dict], start, end, dim: str, camp_filter=None) -> list[dict]:
+def breakdown(meta: list[dict], leads: list[dict], start, end, dim: str, camp_filter=None,
+              sales: list[dict] | None = None) -> list[dict]:
     """Agrega por campanha/conjunto/anúncio dentro do período (só métricas
     agregadas — SEM série diária por estrutura, que inchava o arquivo). A série
     diária existe apenas AGREGADA no nível do período (ver periodo_payload)."""
@@ -79,7 +86,7 @@ def breakdown(meta: list[dict], leads: list[dict], start, end, dim: str, camp_fi
     for r in meta:
         if in_range(r["d"], start, end) and (camp_filter is None or r["camp"] == camp_filter):
             keys.add(key_of(r))
-    for r in leads:
+    for r in list(leads) + list(sales or []):
         if in_range(r["d"], start, end) and (camp_filter is None or r["camp"] == camp_filter):
             keys.add(key_of(r))
 
@@ -92,8 +99,8 @@ def breakdown(meta: list[dict], leads: list[dict], start, end, dim: str, camp_fi
         else:
             camp, adset, ad = k
 
-        a = derived(agg(meta, leads, start, end, camp=camp, adset=adset, ad=ad))
-        if not a["spend"] and not a["leads"]:
+        a = derived(agg(meta, leads, start, end, camp=camp, adset=adset, ad=ad, sales=sales))
+        if not a["spend"] and not a["leads"] and not a["vendas"]:
             continue
         row = totais_dict(a)
         if dim == "camp":
@@ -122,6 +129,9 @@ def consolidado_criativos(por_anuncio: list[dict]) -> list[dict]:
         mqls = sum(o["mqls"] for o in occs)
         clicks = sum(o["clicks"] for o in occs)
         impr = sum(o["impr"] for o in occs)
+        vendas = sum(o["vendas"] for o in occs)
+        fat = sum(o["fat"] or 0 for o in occs)
+        receita = sum(o["receita"] or 0 for o in occs)
         occs_com_mql = [o for o in occs if o["mqls"]]
         melhor = min(occs_com_mql, key=lambda o: o["cpmql"]) if occs_com_mql else None
         pior = max(occs_com_mql, key=lambda o: o["cpmql"]) if occs_com_mql else None
@@ -135,6 +145,9 @@ def consolidado_criativos(por_anuncio: list[dict]) -> list[dict]:
             "cpl": round(spend / leads, 2) if leads else None,
             "txmql": round(mqls / leads, 4) if leads else None,
             "cpmql": round(spend / mqls, 2) if mqls else None,
+            "vendas": vendas, "fat": round(fat, 2), "receita": round(receita, 2),
+            "cac": round(spend / vendas, 2) if vendas else None,
+            "roas": round(fat / spend, 2) if (vendas and spend) else None,
             "melhor_estrutura": (
                 {"campanha": melhor["campanha"], "conjunto": melhor["conjunto"], "cpmql": melhor["cpmql"]}
                 if melhor else None
@@ -159,8 +172,11 @@ def whatsapp_numeros(label: str, start, end, cur: dict, saude: dict) -> dict:
         "connect_rate": "Não disponível", "conv_lp": "Não disponível",
         "leads": num(cur["leads"]), "cpl": money(cur["cpl"]),
         "mqls": num(cur["mqls"]), "cpa_cpmql": money(cur["cpmql"]),
-        "vendas": "Não disponível", "faturamento": "Não disponível",
-        "cac": "Não disponível", "roas": "Não disponível", "ticket_medio": "Não disponível",
+        "vendas": num(cur["vendas"]) if cur.get("vendas") else "Não disponível",
+        "faturamento": money(cur["fat"]) if cur.get("vendas") else "Não disponível",
+        "cac": money(cur["cac"]) if cur.get("cac") is not None else "Não disponível",
+        "roas": f"{cur['roas']:.1f}".replace(".", ",") if cur.get("roas") is not None else "Não disponível",
+        "ticket_medio": money(cur["ticket"]) if cur.get("ticket") is not None else "Não disponível",
         "saude_funil": (
             f"{saude['nota']:.1f}/10 — {saude['classificacao']}" + (" (provisória)" if saude["provisoria"] else "")
             if saude["nota"] is not None else "Nota provisória — dados insuficientes"
@@ -169,17 +185,17 @@ def whatsapp_numeros(label: str, start, end, cur: dict, saude: dict) -> dict:
 
 
 def periodo_payload(meta: list[dict], leads: list[dict], today, start, end, key, date_min, date_max,
-                     meta_cpmql, meta_cac, volume_min) -> dict:
-    cur = derived(agg(meta, leads, start, end))
-    ref7 = derived(agg(meta, leads, today - timedelta(days=6), today))
-    ref14 = derived(agg(meta, leads, today - timedelta(days=13), today))
-    ref30 = derived(agg(meta, leads, today - timedelta(days=29), today))
+                     meta_cpmql, meta_cac, volume_min, sales: list[dict] | None = None) -> dict:
+    cur = derived(agg(meta, leads, start, end, sales=sales))
+    ref7 = derived(agg(meta, leads, today - timedelta(days=6), today, sales=sales))
+    ref14 = derived(agg(meta, leads, today - timedelta(days=13), today, sales=sales))
+    ref30 = derived(agg(meta, leads, today - timedelta(days=29), today, sales=sales))
 
     p_start, p_end, metodo = previous_period(key, start, end, today, date_min, date_max)
-    anterior = derived(agg(meta, leads, p_start, p_end)) if p_start else None
+    anterior = derived(agg(meta, leads, p_start, p_end, sales=sales)) if p_start else None
 
     saude = funnel_health(cur, ref30, meta_cpmql, meta_cac, volume_min, [ref7, ref14, ref30])
-    por_anuncio = breakdown(meta, leads, start, end, "ad")
+    por_anuncio = breakdown(meta, leads, start, end, "ad", sales=sales)
 
     return {
         "range": {"start": start.strftime("%Y-%m-%d"), "end": end.strftime("%Y-%m-%d")},
@@ -190,7 +206,7 @@ def periodo_payload(meta: list[dict], leads: list[dict], today, start, end, key,
         # por campanha/conjunto/anúncio foi REMOVIDA de propósito: ela respondia por
         # ~75% do tamanho do arquivo (≈280k tokens) e ninguém a consome — o veredito
         # por estrutura usa as métricas agregadas de por_campanha/conjunto/anuncio.
-        "serie_diaria": daily_series(meta, leads, start, end)[-60:],
+        "serie_diaria": daily_series(meta, leads, start, end, sales=sales)[-60:],
         "nota_saude": saude,
         "whatsapp_numeros": whatsapp_numeros("", start, end, cur, saude),
         "comparativos": {
@@ -203,8 +219,8 @@ def periodo_payload(meta: list[dict], leads: list[dict], today, start, end, key,
                 "variacao": compare(cur, anterior),
             },
         },
-        "por_campanha": breakdown(meta, leads, start, end, "camp"),
-        "por_conjunto": breakdown(meta, leads, start, end, "adset"),
+        "por_campanha": breakdown(meta, leads, start, end, "camp", sales=sales),
+        "por_conjunto": breakdown(meta, leads, start, end, "adset", sales=sales),
         "por_anuncio": por_anuncio,
         "criativos_consolidado": consolidado_criativos(por_anuncio),
     }
@@ -224,7 +240,7 @@ def main():
     sales_rows = bp.load_rows(bp.EXPORT_URL.format(sid=bp.SPREADSHEET_ID, gid=bp.GID_SALES), args.sales_file)
     leads_lp_rows = bp.load_rows(bp.EXPORT_URL.format(sid=bp.SPREADSHEET_ID, gid=bp.GID_LEADS), args.leads_file)
     data = bp.process(conversas_rows, meta_rows, sales_rows, leads_lp_rows)
-    leads, meta = data["leads"], data["meta"]
+    leads, meta, sales = data["leads"], data["meta"], data["sales"]
 
     now_brt = datetime.now(BRT)
     today = now_brt.date()
@@ -236,7 +252,7 @@ def main():
     out = {
         "generated_at": now_brt.strftime("%d/%m/%Y %H:%M"),
         "generated_at_iso": now_brt.isoformat(),
-        "fonte": "Números brutos agregados a partir do funil (mídia paga × Leads) — insumo para a "
+        "fonte": "Números brutos agregados a partir do funil (mídia paga × Leads × Vendas) — insumo para a "
                  "Routine do Claude escrever build/relatorios.json (Insights de Tráfego). Sem "
                  "interpretação/texto aqui, só aritmética.",
         "params": {
@@ -252,7 +268,7 @@ def main():
     }
     for key, (start, end, label) in periods.items():
         payload = periodo_payload(meta, leads, today, start, end, key, date_min, date_max,
-                                   bp.META_CPMQL, bp.META_CAC, bp.VOLUME_MIN_AMOSTRAL)
+                                   bp.META_CPMQL, bp.META_CAC, bp.VOLUME_MIN_AMOSTRAL, sales=sales)
         payload["whatsapp_numeros"]["periodo_label"] = label
         out["periodos"][key] = {"label": label, **payload}
 

@@ -74,7 +74,7 @@ TOP_ADS_N = 10             # nº de linhas em Top / Piores anúncios
 # localStorage) e as tabelas de anúncios recoram CPMQL/CAC e reavaliam a
 # amostra ao vivo. None = "meta não definida" (métrica aparece sem cor até o
 # gestor preencher).
-META_CPMQL = None          # meta de CPMQL (R$/MQL); None = não definida
+META_CPMQL = 55.0          # meta de CPMQL (R$/MQL, COM imposto) — definida pelo cliente (dez/2026, "primeiro momento")
 META_CAC = None            # meta de CAC (R$/venda); None = não definida
 VOLUME_MIN_AMOSTRAL = SAMPLE_MIN_MQLS  # conversões (MQLs) mínimas p/ amostra confiável
 N_DIAS_CORTE = 5           # dias consecutivos acima do teto p/ considerar corte

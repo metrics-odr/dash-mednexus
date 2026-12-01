@@ -123,6 +123,7 @@ build/gerar_relatorios.py        # gera relatorios.json determinístico (sem IA)
 build/GUIA-RELATORIOS.md            # formato/estrutura dos Insights da aba Relatório (os 7 blocos) — contexto do funil preenchido
 build/GUIA-INTERPRETACAO-METRICAS.md # regras de diagnóstico por métrica (High Ticket) — leitura obrigatória p/ redigir
 build/GUIA-OTIMIZACAO.md          # método 14d·7d·3d·1d (pausa/reduz/escala) + regra de SEMPRE ler as métricas pela dashboard do cliente + links dos clientes
+build/analisar_otimizacao.py       # aplica o método sobre relatorios_dados.json (por campanha/conjunto/anúncio, c/ vendas+CAC) — só leitura
 .github/workflows/deploy.yml    # roda build.py e publica no Pages (workflow_dispatch + schedule + push)
 .github/workflows/briefing.yml  # roda coletar_dados_relatorio.py e commita relatorios_dados.json na main (cron 1x/dia, 23h50 BRT)
 dist/index.html           # saída gerada (gitignored; o Actions reconstrói)
