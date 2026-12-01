@@ -86,11 +86,16 @@ com cuidado, sempre citando o n de vendas.
 - **Verba máxima: R$ 600/dia COM imposto** (assumido diário; confirmar). O gasto no
   Meta Ads vem SEM imposto: teto no Meta = 600 ÷ 1,13806 ≈ **R$ 527/dia** somando
   as contas **MedNexus CA1 (900675294624191) + CA2 (621590540931248)**.
-- O Meta pode gastar bem acima do orçamento diário em alguns dias (observado: dia
-  seguinte a fim de semana parado gastou 134% do orçamento — R$ 725 contra R$ 540,
-  ou R$ 826 com imposto). Para NUNCA passar de R$ 600: somar os orçamentos diários
-  e manter `soma × 1,34 × 1,13806 ≤ 600` → **soma de orçamentos ≤ ~R$ 390/dia sem
-  imposto** (R$ 444 com imposto em dia normal). Alertar o gestor se a soma passar disso.
+- O Meta pode gastar até **75% acima** do orçamento diário num dia (limite semanal =
+  7× o diário; fonte: conhecimento da Meta, confirmar na doc). Observado aqui: dia
+  seguinte a fim de semana parado gastou 134% (R$ 725 contra R$ 540 = R$ 826 c/ imposto).
+  Teto **garantido** de R$ 600 c/ imposto no pior caso: `soma dos orçamentos × 1,75 ×
+  1,13806 ≤ 600` → **soma ≤ R$ 300/dia sem imposto** (≈ R$ 341 c/ imposto em dia
+  normal). NÃO usar R$ 390 (só cobre o pior dia já observado, não o pior possível; erro
+  registrado em dez/2026). Acima de R$ 300, avisar o gestor de que o teto pode ser
+  excedido e perguntar se aceita o risco.
+- Ideia a testar (não verificada): limite de gasto diário por conjunto (`daily_spend_cap`)
+  trava o gasto em 100% do orçamento e permitiria somar mais que R$ 300.
 - Sempre listar orçamento atual → proposto por campanha/conjunto e o total com imposto.
 
 ## 2.3 Ferramenta: `build/analisar_otimizacao.py`
