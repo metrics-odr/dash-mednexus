@@ -37,7 +37,9 @@ alcança `docs.google.com` (só o runner do GitHub Actions alcança):
    **consolidada por criativo** (`criativos_consolidado` — mesmo anúncio em
    várias estruturas) e os **números já formatados do bloco WhatsApp**
    (`whatsapp_numeros`). Roda via `.github/workflows/briefing.yml` (1×/dia,
-   23:50 BRT, + `workflow_dispatch` manual) e commita direto na `main`.
+   23:50 BRT, + `workflow_dispatch` manual) **e também a cada build** do
+   `.github/workflows/deploy.yml` (~30 min), que o atualiza e commita na `main`
+   se mudou — assim a Routine sempre encontra dados frescos.
    **Não é lido pelo site** — é só insumo intermediário, mas faz TODA a
    aritmética pesada para a Routine não precisar recalcular nada (ver §
    "Economia de tokens" abaixo).
