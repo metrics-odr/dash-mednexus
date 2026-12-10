@@ -1,6 +1,6 @@
 {
-  "generated_at": "10/12/2026 16:30",
-  "generated_at_iso": "2026-12-10T16:30:23.589935-03:00",
+  "generated_at": "10/12/2026 16:58",
+  "generated_at_iso": "2026-12-10T16:58:42.872964-03:00",
   "fonte": "Números brutos agregados a partir do funil (mídia paga × Leads) — insumo para a Routine do Claude escrever build/relatorios.json (Insights de Tráfego). Sem interpretação/texto aqui, só aritmética.",
   "params": {
     "tax_factor": 1.13806,
