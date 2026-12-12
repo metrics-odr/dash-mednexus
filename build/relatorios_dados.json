@@ -1,6 +1,6 @@
 {
-  "generated_at": "12/12/2026 01:00",
-  "generated_at_iso": "2026-12-12T01:00:28.842958-03:00",
+  "generated_at": "12/12/2026 01:30",
+  "generated_at_iso": "2026-12-12T01:30:20.039145-03:00",
   "fonte": "Números brutos agregados a partir do funil (mídia paga × Leads) — insumo para a Routine do Claude escrever build/relatorios.json (Insights de Tráfego). Sem interpretação/texto aqui, só aritmética.",
   "params": {
     "tax_factor": 1.13806,
@@ -67,8 +67,8 @@
       },
       "comparativos": {
         "7d": {
-          "spend": 3206.26,
-          "impr": 24796.0,
+          "spend": 3206.62,
+          "impr": 24797.0,
           "clicks": 692.0,
           "leads": 76,
           "mqls": 42,
@@ -77,24 +77,24 @@
           "cpl": 42.19,
           "convform": 0.1098,
           "txmql": 0.5526,
-          "cpmql": 76.34
+          "cpmql": 76.35
         },
         "14d": {
-          "spend": 7032.49,
-          "impr": 50566.0,
+          "spend": 7032.86,
+          "impr": 50567.0,
           "clicks": 1279.0,
           "leads": 166,
           "mqls": 94,
           "cpm": 139.08,
           "ctr": 0.0253,
-          "cpl": 42.36,
+          "cpl": 42.37,
           "convform": 0.1298,
           "txmql": 0.5663,
-          "cpmql": 74.81
+          "cpmql": 74.82
         },
         "30d": {
-          "spend": 13929.62,
-          "impr": 90593.0,
+          "spend": 13929.98,
+          "impr": 90594.0,
           "clicks": 2057.0,
           "leads": 332,
           "mqls": 192,
@@ -112,23 +112,23 @@
           },
           "metodo": "período imediatamente anterior, mesma duração",
           "totais": {
-            "spend": 422.5,
-            "impr": 3454.0,
+            "spend": 422.87,
+            "impr": 3455.0,
             "clicks": 109.0,
             "leads": 6,
             "mqls": 3,
-            "cpm": 122.32,
-            "ctr": 0.0316,
-            "cpl": 70.42,
+            "cpm": 122.39,
+            "ctr": 0.0315,
+            "cpl": 70.48,
             "convform": 0.055,
             "txmql": 0.5,
-            "cpmql": 140.83
+            "cpmql": 140.96
           },
           "variacao": {
             "spend": {
               "atual": 0.0,
-              "anterior": 422.50477500000005,
-              "delta_abs": -422.5048,
+              "anterior": 422.8689542,
+              "delta_abs": -422.869,
               "delta_pct": -1.0,
               "delta_pp": null,
               "direcao": "melhorou",
@@ -136,8 +136,8 @@
             },
             "impr": {
               "atual": 0,
-              "anterior": 3454.0,
-              "delta_abs": -3454.0,
+              "anterior": 3455.0,
+              "delta_abs": -3455.0,
               "delta_pct": -1.0,
               "delta_pp": null,
               "direcao": "piorou",
@@ -172,7 +172,7 @@
             },
             "cpm": {
               "atual": null,
-              "anterior": 122.32332802547772,
+              "anterior": 122.39332972503618,
               "delta_abs": null,
               "delta_pct": null,
               "delta_pp": null,
@@ -181,7 +181,7 @@
             },
             "ctr": {
               "atual": null,
-              "anterior": 0.031557614360162134,
+              "anterior": 0.03154848046309696,
               "delta_abs": null,
               "delta_pct": null,
               "delta_pp": null,
@@ -190,7 +190,7 @@
             },
             "cpl": {
               "atual": null,
-              "anterior": 70.41746250000001,
+              "anterior": 70.47815903333334,
               "delta_abs": null,
               "delta_pct": null,
               "delta_pp": null,
@@ -217,7 +217,7 @@
             },
             "cpmql": {
               "atual": null,
-              "anterior": 140.83492500000003,
+              "anterior": 140.95631806666668,
               "delta_abs": null,
               "delta_pct": null,
               "delta_pp": null,
@@ -239,31 +239,31 @@
         "end": "2026-12-11"
       },
       "totais": {
-        "spend": 422.5,
-        "impr": 3454.0,
+        "spend": 422.87,
+        "impr": 3455.0,
         "clicks": 109.0,
         "leads": 6,
         "mqls": 3,
-        "cpm": 122.32,
-        "ctr": 0.0316,
-        "cpl": 70.42,
+        "cpm": 122.39,
+        "ctr": 0.0315,
+        "cpl": 70.48,
         "convform": 0.055,
         "txmql": 0.5,
-        "cpmql": 140.83
+        "cpmql": 140.96
       },
       "serie_diaria": [
         {
           "d": "2026-12-11",
-          "spend": 422.5,
-          "impr": 3454.0,
+          "spend": 422.87,
+          "impr": 3455.0,
           "clicks": 109.0,
           "leads": 6,
           "mqls": 3,
-          "cpm": 122.32,
-          "ctr": 0.0316,
-          "cpl": 70.42,
+          "cpm": 122.39,
+          "ctr": 0.0315,
+          "cpl": 70.48,
           "txmql": 0.5,
-          "cpmql": 140.83
+          "cpmql": 140.96
         }
       ],
       "nota_saude": {
@@ -283,15 +283,15 @@
       "whatsapp_numeros": {
         "periodo_label": "Ontem",
         "periodo_range": "11/12/2026 a 11/12/2026",
-        "gasto": "R$ 422,50",
-        "cpm": "R$ 122,32",
+        "gasto": "R$ 422,87",
+        "cpm": "R$ 122,39",
         "ctr": "3,2%",
         "connect_rate": "Não disponível",
         "conv_lp": "Não disponível",
         "leads": "6",
-        "cpl": "R$ 70,42",
+        "cpl": "R$ 70,48",
         "mqls": "3",
-        "cpa_cpmql": "R$ 140,83",
+        "cpa_cpmql": "R$ 140,96",
         "vendas": "Não disponível",
         "faturamento": "Não disponível",
         "cac": "Não disponível",
@@ -301,8 +301,8 @@
       },
       "comparativos": {
         "7d": {
-          "spend": 3206.26,
-          "impr": 24796.0,
+          "spend": 3206.62,
+          "impr": 24797.0,
           "clicks": 692.0,
           "leads": 76,
           "mqls": 42,
@@ -311,24 +311,24 @@
           "cpl": 42.19,
           "convform": 0.1098,
           "txmql": 0.5526,
-          "cpmql": 76.34
+          "cpmql": 76.35
         },
         "14d": {
-          "spend": 7032.49,
-          "impr": 50566.0,
+          "spend": 7032.86,
+          "impr": 50567.0,
           "clicks": 1279.0,
           "leads": 166,
           "mqls": 94,
           "cpm": 139.08,
           "ctr": 0.0253,
-          "cpl": 42.36,
+          "cpl": 42.37,
           "convform": 0.1298,
           "txmql": 0.5663,
-          "cpmql": 74.81
+          "cpmql": 74.82
         },
         "30d": {
-          "spend": 13929.62,
-          "impr": 90593.0,
+          "spend": 13929.98,
+          "impr": 90594.0,
           "clicks": 2057.0,
           "leads": 332,
           "mqls": 192,
@@ -360,19 +360,19 @@
           },
           "variacao": {
             "spend": {
-              "atual": 422.50477500000005,
+              "atual": 422.8689542,
               "anterior": 485.4736348,
-              "delta_abs": -62.9689,
-              "delta_pct": -0.1297,
+              "delta_abs": -62.6047,
+              "delta_pct": -0.129,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": true
             },
             "impr": {
-              "atual": 3454.0,
+              "atual": 3455.0,
               "anterior": 3978.0,
-              "delta_abs": -524.0,
-              "delta_pct": -0.1317,
+              "delta_abs": -523.0,
+              "delta_pct": -0.1315,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
@@ -405,28 +405,28 @@
               "material": true
             },
             "cpm": {
-              "atual": 122.32332802547772,
+              "atual": 122.39332972503618,
               "anterior": 122.03962664655606,
-              "delta_abs": 0.2837,
-              "delta_pct": 0.0023,
+              "delta_abs": 0.3537,
+              "delta_pct": 0.0029,
               "delta_pp": null,
               "direcao": "piorou",
               "material": false
             },
             "ctr": {
-              "atual": 0.031557614360162134,
+              "atual": 0.03154848046309696,
               "anterior": 0.026897938662644547,
               "delta_abs": 0.0047,
-              "delta_pct": 0.1732,
+              "delta_pct": 0.1729,
               "delta_pp": 0.47,
               "direcao": "melhorou",
               "material": false
             },
             "cpl": {
-              "atual": 70.41746250000001,
+              "atual": 70.47815903333334,
               "anterior": 28.55727263529412,
-              "delta_abs": 41.8602,
-              "delta_pct": 1.4658,
+              "delta_abs": 41.9209,
+              "delta_pct": 1.468,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
@@ -450,10 +450,10 @@
               "material": true
             },
             "cpmql": {
-              "atual": 140.83492500000003,
+              "atual": 140.95631806666668,
               "anterior": 44.1339668,
-              "delta_abs": 96.701,
-              "delta_pct": 2.1911,
+              "delta_abs": 96.8224,
+              "delta_pct": 2.1938,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
@@ -505,14 +505,14 @@
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-07 | 1-3-1 | AD01 | CostCap"
         },
         {
-          "spend": 39.67,
-          "impr": 121.0,
+          "spend": 40.04,
+          "impr": 122.0,
           "clicks": 2.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 327.87,
-          "ctr": 0.0165,
-          "cpl": 39.67,
+          "cpm": 328.17,
+          "ctr": 0.0164,
+          "cpl": 40.04,
           "convform": 0.5,
           "txmql": 0.0,
           "cpmql": null,
@@ -682,14 +682,14 @@
           "conjunto": "01 | AUTO | Interesses | AD96"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -1007,14 +1007,14 @@
           "anuncio": "ad92_vid_MedNexus-IA_UGC"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -1429,14 +1429,14 @@
               "conjunto": "02 | AUTO | Interesses | ad95"
             }
           ],
-          "spend": 95.55,
-          "impr": 619.0,
+          "spend": 95.92,
+          "impr": 620.0,
           "clicks": 5.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 154.36,
+          "cpm": 154.71,
           "ctr": 0.0081,
-          "cpl": 95.55,
+          "cpl": 95.92,
           "txmql": 0.0,
           "cpmql": null,
           "melhor_estrutura": null,
@@ -1773,17 +1773,17 @@
         "end": "2026-12-12"
       },
       "totais": {
-        "spend": 907.98,
-        "impr": 7432.0,
+        "spend": 908.34,
+        "impr": 7433.0,
         "clicks": 216.0,
         "leads": 23,
         "mqls": 14,
-        "cpm": 122.17,
+        "cpm": 122.2,
         "ctr": 0.0291,
-        "cpl": 39.48,
+        "cpl": 39.49,
         "convform": 0.1065,
         "txmql": 0.6087,
-        "cpmql": 64.86
+        "cpmql": 64.88
       },
       "serie_diaria": [
         {
@@ -1801,16 +1801,16 @@
         },
         {
           "d": "2026-12-11",
-          "spend": 422.5,
-          "impr": 3454.0,
+          "spend": 422.87,
+          "impr": 3455.0,
           "clicks": 109.0,
           "leads": 6,
           "mqls": 3,
-          "cpm": 122.32,
-          "ctr": 0.0316,
-          "cpl": 70.42,
+          "cpm": 122.39,
+          "ctr": 0.0315,
+          "cpl": 70.48,
           "txmql": 0.5,
-          "cpmql": 140.83
+          "cpmql": 140.96
         }
       ],
       "nota_saude": {
@@ -1830,15 +1830,15 @@
       "whatsapp_numeros": {
         "periodo_label": "3 dias",
         "periodo_range": "10/12/2026 a 12/12/2026",
-        "gasto": "R$ 907,98",
-        "cpm": "R$ 122,17",
+        "gasto": "R$ 908,34",
+        "cpm": "R$ 122,20",
         "ctr": "2,9%",
         "connect_rate": "Não disponível",
         "conv_lp": "Não disponível",
         "leads": "23",
-        "cpl": "R$ 39,48",
+        "cpl": "R$ 39,49",
         "mqls": "14",
-        "cpa_cpmql": "R$ 64,86",
+        "cpa_cpmql": "R$ 64,88",
         "vendas": "Não disponível",
         "faturamento": "Não disponível",
         "cac": "Não disponível",
@@ -1848,8 +1848,8 @@
       },
       "comparativos": {
         "7d": {
-          "spend": 3206.26,
-          "impr": 24796.0,
+          "spend": 3206.62,
+          "impr": 24797.0,
           "clicks": 692.0,
           "leads": 76,
           "mqls": 42,
@@ -1858,24 +1858,24 @@
           "cpl": 42.19,
           "convform": 0.1098,
           "txmql": 0.5526,
-          "cpmql": 76.34
+          "cpmql": 76.35
         },
         "14d": {
-          "spend": 7032.49,
-          "impr": 50566.0,
+          "spend": 7032.86,
+          "impr": 50567.0,
           "clicks": 1279.0,
           "leads": 166,
           "mqls": 94,
           "cpm": 139.08,
           "ctr": 0.0253,
-          "cpl": 42.36,
+          "cpl": 42.37,
           "convform": 0.1298,
           "txmql": 0.5663,
-          "cpmql": 74.81
+          "cpmql": 74.82
         },
         "30d": {
-          "spend": 13929.62,
-          "impr": 90593.0,
+          "spend": 13929.98,
+          "impr": 90594.0,
           "clicks": 2057.0,
           "leads": 332,
           "mqls": 192,
@@ -1907,19 +1907,19 @@
           },
           "variacao": {
             "spend": {
-              "atual": 907.9784098000001,
+              "atual": 908.342589,
               "anterior": 2298.2780282000003,
-              "delta_abs": -1390.2996,
-              "delta_pct": -0.6049,
+              "delta_abs": -1389.9354,
+              "delta_pct": -0.6048,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": true
             },
             "impr": {
-              "atual": 7432.0,
+              "atual": 7433.0,
               "anterior": 17364.0,
-              "delta_abs": -9932.0,
-              "delta_pct": -0.572,
+              "delta_abs": -9931.0,
+              "delta_pct": -0.5719,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
@@ -1952,28 +1952,28 @@
               "material": true
             },
             "cpm": {
-              "atual": 122.17147602260498,
+              "atual": 122.20403457554151,
               "anterior": 132.35878992167704,
-              "delta_abs": -10.1873,
-              "delta_pct": -0.077,
+              "delta_abs": -10.1548,
+              "delta_pct": -0.0767,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": false
             },
             "ctr": {
-              "atual": 0.02906350914962325,
+              "atual": 0.02905959908516077,
               "anterior": 0.027413038470398526,
-              "delta_abs": 0.0017,
-              "delta_pct": 0.0602,
-              "delta_pp": 0.17,
+              "delta_abs": 0.0016,
+              "delta_pct": 0.0601,
+              "delta_pp": 0.16,
               "direcao": "melhorou",
               "material": false
             },
             "cpl": {
-              "atual": 39.477322165217394,
+              "atual": 39.49315604347826,
               "anterior": 43.363736381132085,
-              "delta_abs": -3.8864,
-              "delta_pct": -0.0896,
+              "delta_abs": -3.8706,
+              "delta_pct": -0.0893,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": false
@@ -1997,10 +1997,10 @@
               "material": true
             },
             "cpmql": {
-              "atual": 64.85560070000001,
+              "atual": 64.8816135,
               "anterior": 82.08135815000001,
-              "delta_abs": -17.2258,
-              "delta_pct": -0.2099,
+              "delta_abs": -17.1997,
+              "delta_pct": -0.2095,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": true
@@ -2094,14 +2094,14 @@
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-01 | CostCap"
         },
         {
-          "spend": 39.67,
-          "impr": 121.0,
+          "spend": 40.04,
+          "impr": 122.0,
           "clicks": 2.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 327.87,
-          "ctr": 0.0165,
-          "cpl": 39.67,
+          "cpm": 328.17,
+          "ctr": 0.0164,
+          "cpl": 40.04,
           "convform": 0.5,
           "txmql": 0.0,
           "cpmql": null,
@@ -2348,14 +2348,14 @@
           "conjunto": "01 | AUTO | Interesses | AD01"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -2741,14 +2741,14 @@
           "anuncio": "AD01"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -3137,16 +3137,16 @@
               "conjunto": "02 | AUTO | Interesses | ad95"
             }
           ],
-          "spend": 149.12,
-          "impr": 1070.0,
+          "spend": 149.49,
+          "impr": 1071.0,
           "clicks": 14.0,
           "leads": 5,
           "mqls": 3,
-          "cpm": 139.36,
+          "cpm": 139.58,
           "ctr": 0.0131,
-          "cpl": 29.82,
+          "cpl": 29.9,
           "txmql": 0.6,
-          "cpmql": 49.71,
+          "cpmql": 49.83,
           "melhor_estrutura": {
             "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
             "conjunto": "01 | AUTO | Interesses | AD95",
@@ -3485,8 +3485,8 @@
         "end": "2026-12-12"
       },
       "totais": {
-        "spend": 3206.26,
-        "impr": 24796.0,
+        "spend": 3206.62,
+        "impr": 24797.0,
         "clicks": 692.0,
         "leads": 76,
         "mqls": 42,
@@ -3495,7 +3495,7 @@
         "cpl": 42.19,
         "convform": 0.1098,
         "txmql": 0.5526,
-        "cpmql": 76.34
+        "cpmql": 76.35
       },
       "serie_diaria": [
         {
@@ -3552,16 +3552,16 @@
         },
         {
           "d": "2026-12-11",
-          "spend": 422.5,
-          "impr": 3454.0,
+          "spend": 422.87,
+          "impr": 3455.0,
           "clicks": 109.0,
           "leads": 6,
           "mqls": 3,
-          "cpm": 122.32,
-          "ctr": 0.0316,
-          "cpl": 70.42,
+          "cpm": 122.39,
+          "ctr": 0.0315,
+          "cpl": 70.48,
           "txmql": 0.5,
-          "cpmql": 140.83
+          "cpmql": 140.96
         }
       ],
       "nota_saude": {
@@ -3581,7 +3581,7 @@
       "whatsapp_numeros": {
         "periodo_label": "7 dias",
         "periodo_range": "06/12/2026 a 12/12/2026",
-        "gasto": "R$ 3.206,26",
+        "gasto": "R$ 3.206,62",
         "cpm": "R$ 129,31",
         "ctr": "2,8%",
         "connect_rate": "Não disponível",
@@ -3589,7 +3589,7 @@
         "leads": "76",
         "cpl": "R$ 42,19",
         "mqls": "42",
-        "cpa_cpmql": "R$ 76,34",
+        "cpa_cpmql": "R$ 76,35",
         "vendas": "Não disponível",
         "faturamento": "Não disponível",
         "cac": "Não disponível",
@@ -3599,8 +3599,8 @@
       },
       "comparativos": {
         "7d": {
-          "spend": 3206.26,
-          "impr": 24796.0,
+          "spend": 3206.62,
+          "impr": 24797.0,
           "clicks": 692.0,
           "leads": 76,
           "mqls": 42,
@@ -3609,24 +3609,24 @@
           "cpl": 42.19,
           "convform": 0.1098,
           "txmql": 0.5526,
-          "cpmql": 76.34
+          "cpmql": 76.35
         },
         "14d": {
-          "spend": 7032.49,
-          "impr": 50566.0,
+          "spend": 7032.86,
+          "impr": 50567.0,
           "clicks": 1279.0,
           "leads": 166,
           "mqls": 94,
           "cpm": 139.08,
           "ctr": 0.0253,
-          "cpl": 42.36,
+          "cpl": 42.37,
           "convform": 0.1298,
           "txmql": 0.5663,
-          "cpmql": 74.81
+          "cpmql": 74.82
         },
         "30d": {
-          "spend": 13929.62,
-          "impr": 90593.0,
+          "spend": 13929.98,
+          "impr": 90594.0,
           "clicks": 2057.0,
           "leads": 332,
           "mqls": 192,
@@ -3658,18 +3658,18 @@
           },
           "variacao": {
             "spend": {
-              "atual": 3206.2564380000003,
+              "atual": 3206.6206172,
               "anterior": 3826.2373842000006,
-              "delta_abs": -619.9809,
-              "delta_pct": -0.162,
+              "delta_abs": -619.6168,
+              "delta_pct": -0.1619,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": true
             },
             "impr": {
-              "atual": 24796.0,
+              "atual": 24797.0,
               "anterior": 25770.0,
-              "delta_abs": -974.0,
+              "delta_abs": -973.0,
               "delta_pct": -0.0378,
               "delta_pp": null,
               "direcao": "piorou",
@@ -3703,28 +3703,28 @@
               "material": true
             },
             "cpm": {
-              "atual": 129.3053894983062,
+              "atual": 129.31486136226158,
               "anterior": 148.47642158323634,
-              "delta_abs": -19.171,
+              "delta_abs": -19.1616,
               "delta_pct": -0.1291,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": true
             },
             "ctr": {
-              "atual": 0.027907727052750443,
+              "atual": 0.027906601605032867,
               "anterior": 0.022778424524641055,
               "delta_abs": 0.0051,
-              "delta_pct": 0.2252,
+              "delta_pct": 0.2251,
               "delta_pp": 0.51,
               "direcao": "melhorou",
               "material": false
             },
             "cpl": {
-              "atual": 42.18758471052632,
+              "atual": 42.192376542105265,
               "anterior": 42.51374871333334,
-              "delta_abs": -0.3262,
-              "delta_pct": -0.0077,
+              "delta_abs": -0.3214,
+              "delta_pct": -0.0076,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": false
@@ -3748,10 +3748,10 @@
               "material": false
             },
             "cpmql": {
-              "atual": 76.33943900000001,
+              "atual": 76.34810993333333,
               "anterior": 73.58148815769232,
-              "delta_abs": 2.758,
-              "delta_pct": 0.0375,
+              "delta_abs": 2.7666,
+              "delta_pct": 0.0376,
               "delta_pp": null,
               "direcao": "piorou",
               "material": false
@@ -3901,14 +3901,14 @@
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-09-30 | 1-3-1 | AD01 | V3"
         },
         {
-          "spend": 39.67,
-          "impr": 121.0,
+          "spend": 40.04,
+          "impr": 122.0,
           "clicks": 2.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 327.87,
-          "ctr": 0.0165,
-          "cpl": 39.67,
+          "cpm": 328.17,
+          "ctr": 0.0164,
+          "cpl": 40.04,
           "convform": 0.5,
           "txmql": 0.0,
           "cpmql": null,
@@ -4260,14 +4260,14 @@
           "conjunto": "02 | AUTO | Interesses | AD01"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -4812,14 +4812,14 @@
           "anuncio": "ad90_est_MedNexus-noticia-breakingnews"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -5402,16 +5402,16 @@
               "conjunto": "02 | AUTO | Interesses | ad95"
             }
           ],
-          "spend": 149.12,
-          "impr": 1070.0,
+          "spend": 149.49,
+          "impr": 1071.0,
           "clicks": 14.0,
           "leads": 5,
           "mqls": 3,
-          "cpm": 139.36,
+          "cpm": 139.58,
           "ctr": 0.0131,
-          "cpl": 29.82,
+          "cpl": 29.9,
           "txmql": 0.6,
-          "cpmql": 49.71,
+          "cpmql": 49.83,
           "melhor_estrutura": {
             "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
             "conjunto": "01 | AUTO | Interesses | AD95",
@@ -5584,17 +5584,17 @@
         "end": "2026-12-12"
       },
       "totais": {
-        "spend": 7032.49,
-        "impr": 50566.0,
+        "spend": 7032.86,
+        "impr": 50567.0,
         "clicks": 1279.0,
         "leads": 166,
         "mqls": 94,
         "cpm": 139.08,
         "ctr": 0.0253,
-        "cpl": 42.36,
+        "cpl": 42.37,
         "convform": 0.1298,
         "txmql": 0.5663,
-        "cpmql": 74.81
+        "cpmql": 74.82
       },
       "serie_diaria": [
         {
@@ -5729,16 +5729,16 @@
         },
         {
           "d": "2026-12-11",
-          "spend": 422.5,
-          "impr": 3454.0,
+          "spend": 422.87,
+          "impr": 3455.0,
           "clicks": 109.0,
           "leads": 6,
           "mqls": 3,
-          "cpm": 122.32,
-          "ctr": 0.0316,
-          "cpl": 70.42,
+          "cpm": 122.39,
+          "ctr": 0.0315,
+          "cpl": 70.48,
           "txmql": 0.5,
-          "cpmql": 140.83
+          "cpmql": 140.96
         }
       ],
       "nota_saude": {
@@ -5758,15 +5758,15 @@
       "whatsapp_numeros": {
         "periodo_label": "14 dias",
         "periodo_range": "29/11/2026 a 12/12/2026",
-        "gasto": "R$ 7.032,49",
+        "gasto": "R$ 7.032,86",
         "cpm": "R$ 139,08",
         "ctr": "2,5%",
         "connect_rate": "Não disponível",
         "conv_lp": "Não disponível",
         "leads": "166",
-        "cpl": "R$ 42,36",
+        "cpl": "R$ 42,37",
         "mqls": "94",
-        "cpa_cpmql": "R$ 74,81",
+        "cpa_cpmql": "R$ 74,82",
         "vendas": "Não disponível",
         "faturamento": "Não disponível",
         "cac": "Não disponível",
@@ -5776,8 +5776,8 @@
       },
       "comparativos": {
         "7d": {
-          "spend": 3206.26,
-          "impr": 24796.0,
+          "spend": 3206.62,
+          "impr": 24797.0,
           "clicks": 692.0,
           "leads": 76,
           "mqls": 42,
@@ -5786,24 +5786,24 @@
           "cpl": 42.19,
           "convform": 0.1098,
           "txmql": 0.5526,
-          "cpmql": 76.34
+          "cpmql": 76.35
         },
         "14d": {
-          "spend": 7032.49,
-          "impr": 50566.0,
+          "spend": 7032.86,
+          "impr": 50567.0,
           "clicks": 1279.0,
           "leads": 166,
           "mqls": 94,
           "cpm": 139.08,
           "ctr": 0.0253,
-          "cpl": 42.36,
+          "cpl": 42.37,
           "convform": 0.1298,
           "txmql": 0.5663,
-          "cpmql": 74.81
+          "cpmql": 74.82
         },
         "30d": {
-          "spend": 13929.62,
-          "impr": 90593.0,
+          "spend": 13929.98,
+          "impr": 90594.0,
           "clicks": 2057.0,
           "leads": 332,
           "mqls": 192,
@@ -5835,18 +5835,18 @@
           },
           "variacao": {
             "spend": {
-              "atual": 7032.4938222,
+              "atual": 7032.8580014,
               "anterior": 6385.905033200001,
-              "delta_abs": 646.5888,
+              "delta_abs": 646.953,
               "delta_pct": 0.1013,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
             },
             "impr": {
-              "atual": 50566.0,
+              "atual": 50567.0,
               "anterior": 36549.0,
-              "delta_abs": 14017.0,
+              "delta_abs": 14018.0,
               "delta_pct": 0.3835,
               "delta_pp": null,
               "direcao": "melhorou",
@@ -5880,16 +5880,16 @@
               "material": false
             },
             "cpm": {
-              "atual": 139.07554131629948,
+              "atual": 139.07999290841852,
               "anterior": 174.72174432132206,
-              "delta_abs": -35.6462,
+              "delta_abs": -35.6418,
               "delta_pct": -0.204,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": true
             },
             "ctr": {
-              "atual": 0.025293675592295218,
+              "atual": 0.02529317539106532,
               "anterior": 0.019590139265096174,
               "delta_abs": 0.0057,
               "delta_pct": 0.2911,
@@ -5898,10 +5898,10 @@
               "material": false
             },
             "cpl": {
-              "atual": 42.36442061566265,
+              "atual": 42.36661446626506,
               "anterior": 41.737941393464055,
-              "delta_abs": 0.6265,
-              "delta_pct": 0.015,
+              "delta_abs": 0.6287,
+              "delta_pct": 0.0151,
               "delta_pp": null,
               "direcao": "piorou",
               "material": false
@@ -5925,9 +5925,9 @@
               "material": false
             },
             "cpmql": {
-              "atual": 74.81376406595744,
+              "atual": 74.81763831276595,
               "anterior": 71.75174194606743,
-              "delta_abs": 3.062,
+              "delta_abs": 3.0659,
               "delta_pct": 0.0427,
               "delta_pp": null,
               "direcao": "piorou",
@@ -6092,14 +6092,14 @@
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-23 | Reteste | CA2"
         },
         {
-          "spend": 39.67,
-          "impr": 121.0,
+          "spend": 40.04,
+          "impr": 122.0,
           "clicks": 2.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 327.87,
-          "ctr": 0.0165,
-          "cpl": 39.67,
+          "cpm": 328.17,
+          "ctr": 0.0164,
+          "cpl": 40.04,
           "convform": 0.5,
           "txmql": 0.0,
           "cpmql": null,
@@ -6526,14 +6526,14 @@
           "conjunto": "02 | AUTO | ADV ON | AD01"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -7177,14 +7177,14 @@
           "anuncio": "ad90_est_MedNexus-noticia-breakingnews"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -7735,16 +7735,16 @@
               "conjunto": "02 | AUTO | Interesses | ad95"
             }
           ],
-          "spend": 149.12,
-          "impr": 1070.0,
+          "spend": 149.49,
+          "impr": 1071.0,
           "clicks": 14.0,
           "leads": 5,
           "mqls": 3,
-          "cpm": 139.36,
+          "cpm": 139.58,
           "ctr": 0.0131,
-          "cpl": 29.82,
+          "cpl": 29.9,
           "txmql": 0.6,
-          "cpmql": 49.71,
+          "cpmql": 49.83,
           "melhor_estrutura": {
             "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
             "conjunto": "01 | AUTO | Interesses | AD95",
@@ -7965,8 +7965,8 @@
         "end": "2026-12-12"
       },
       "totais": {
-        "spend": 13929.62,
-        "impr": 90593.0,
+        "spend": 13929.98,
+        "impr": 90594.0,
         "clicks": 2057.0,
         "leads": 332,
         "mqls": 192,
@@ -8279,16 +8279,16 @@
         },
         {
           "d": "2026-12-11",
-          "spend": 422.5,
-          "impr": 3454.0,
+          "spend": 422.87,
+          "impr": 3455.0,
           "clicks": 109.0,
           "leads": 6,
           "mqls": 3,
-          "cpm": 122.32,
-          "ctr": 0.0316,
-          "cpl": 70.42,
+          "cpm": 122.39,
+          "ctr": 0.0315,
+          "cpl": 70.48,
           "txmql": 0.5,
-          "cpmql": 140.83
+          "cpmql": 140.96
         }
       ],
       "nota_saude": {
@@ -8308,7 +8308,7 @@
       "whatsapp_numeros": {
         "periodo_label": "30 dias",
         "periodo_range": "13/11/2026 a 12/12/2026",
-        "gasto": "R$ 13.929,62",
+        "gasto": "R$ 13.929,98",
         "cpm": "R$ 153,76",
         "ctr": "2,3%",
         "connect_rate": "Não disponível",
@@ -8326,8 +8326,8 @@
       },
       "comparativos": {
         "7d": {
-          "spend": 3206.26,
-          "impr": 24796.0,
+          "spend": 3206.62,
+          "impr": 24797.0,
           "clicks": 692.0,
           "leads": 76,
           "mqls": 42,
@@ -8336,24 +8336,24 @@
           "cpl": 42.19,
           "convform": 0.1098,
           "txmql": 0.5526,
-          "cpmql": 76.34
+          "cpmql": 76.35
         },
         "14d": {
-          "spend": 7032.49,
-          "impr": 50566.0,
+          "spend": 7032.86,
+          "impr": 50567.0,
           "clicks": 1279.0,
           "leads": 166,
           "mqls": 94,
           "cpm": 139.08,
           "ctr": 0.0253,
-          "cpl": 42.36,
+          "cpl": 42.37,
           "convform": 0.1298,
           "txmql": 0.5663,
-          "cpmql": 74.81
+          "cpmql": 74.82
         },
         "30d": {
-          "spend": 13929.62,
-          "impr": 90593.0,
+          "spend": 13929.98,
+          "impr": 90594.0,
           "clicks": 2057.0,
           "leads": 332,
           "mqls": 192,
@@ -8385,18 +8385,18 @@
           },
           "variacao": {
             "spend": {
-              "atual": 13929.615407400002,
+              "atual": 13929.979586600002,
               "anterior": 12540.681461000002,
-              "delta_abs": 1388.9339,
+              "delta_abs": 1389.2981,
               "delta_pct": 0.1108,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
             },
             "impr": {
-              "atual": 90593.0,
+              "atual": 90594.0,
               "anterior": 132178.0,
-              "delta_abs": -41585.0,
+              "delta_abs": -41584.0,
               "delta_pct": -0.3146,
               "delta_pp": null,
               "direcao": "piorou",
@@ -8430,16 +8430,16 @@
               "material": false
             },
             "cpm": {
-              "atual": 153.76039437263367,
+              "atual": 153.7627170298254,
               "anterior": 94.87722208688285,
-              "delta_abs": 58.8832,
+              "delta_abs": 58.8855,
               "delta_pct": 0.6206,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
             },
             "ctr": {
-              "atual": 0.02270594858322387,
+              "atual": 0.022705697949091552,
               "anterior": 0.017332687739260694,
               "delta_abs": 0.0054,
               "delta_pct": 0.31,
@@ -8448,9 +8448,9 @@
               "material": false
             },
             "cpl": {
-              "atual": 41.95667291385543,
+              "atual": 41.95776983915663,
               "anterior": 40.982619153594776,
-              "delta_abs": 0.9741,
+              "delta_abs": 0.9752,
               "delta_pct": 0.0238,
               "delta_pp": null,
               "direcao": "piorou",
@@ -8475,9 +8475,9 @@
               "material": true
             },
             "cpmql": {
-              "atual": 72.55008024687501,
+              "atual": 72.55197701354167,
               "anterior": 63.33677505555556,
-              "delta_abs": 9.2133,
+              "delta_abs": 9.2152,
               "delta_pct": 0.1455,
               "delta_pp": null,
               "direcao": "piorou",
@@ -8670,14 +8670,14 @@
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | ABO | 2026-12-07 | Escala IA | CA2"
         },
         {
-          "spend": 39.67,
-          "impr": 121.0,
+          "spend": 40.04,
+          "impr": 122.0,
           "clicks": 2.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 327.87,
-          "ctr": 0.0165,
-          "cpl": 39.67,
+          "cpm": 328.17,
+          "ctr": 0.0164,
+          "cpl": 40.04,
           "convform": 0.5,
           "txmql": 0.0,
           "cpmql": null,
@@ -9207,14 +9207,14 @@
           "conjunto": "01 | AUTO | Interesses | AD89"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -9999,14 +9999,14 @@
           "anuncio": "ad90_est_MedNexus-noticia-breakingnews"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -10605,16 +10605,16 @@
               "conjunto": "02 | AUTO | Interesses | ad95"
             }
           ],
-          "spend": 149.12,
-          "impr": 1070.0,
+          "spend": 149.49,
+          "impr": 1071.0,
           "clicks": 14.0,
           "leads": 5,
           "mqls": 3,
-          "cpm": 139.36,
+          "cpm": 139.58,
           "ctr": 0.0131,
-          "cpl": 29.82,
+          "cpl": 29.9,
           "txmql": 0.6,
-          "cpmql": 49.71,
+          "cpmql": 49.83,
           "melhor_estrutura": {
             "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
             "conjunto": "01 | AUTO | Interesses | AD95",
@@ -10899,17 +10899,17 @@
         "end": "2026-12-12"
       },
       "totais": {
-        "spend": 6206.76,
-        "impr": 45233.0,
+        "spend": 6207.13,
+        "impr": 45234.0,
         "clicks": 1172.0,
         "leads": 139,
         "mqls": 82,
         "cpm": 137.22,
         "ctr": 0.0259,
-        "cpl": 44.65,
+        "cpl": 44.66,
         "convform": 0.1186,
         "txmql": 0.5899,
-        "cpmql": 75.69
+        "cpmql": 75.7
       },
       "serie_diaria": [
         {
@@ -11031,16 +11031,16 @@
         },
         {
           "d": "2026-12-11",
-          "spend": 422.5,
-          "impr": 3454.0,
+          "spend": 422.87,
+          "impr": 3455.0,
           "clicks": 109.0,
           "leads": 6,
           "mqls": 3,
-          "cpm": 122.32,
-          "ctr": 0.0316,
-          "cpl": 70.42,
+          "cpm": 122.39,
+          "ctr": 0.0315,
+          "cpl": 70.48,
           "txmql": 0.5,
-          "cpmql": 140.83
+          "cpmql": 140.96
         }
       ],
       "nota_saude": {
@@ -11060,15 +11060,15 @@
       "whatsapp_numeros": {
         "periodo_label": "Este mês",
         "periodo_range": "01/12/2026 a 12/12/2026",
-        "gasto": "R$ 6.206,76",
+        "gasto": "R$ 6.207,13",
         "cpm": "R$ 137,22",
         "ctr": "2,6%",
         "connect_rate": "Não disponível",
         "conv_lp": "Não disponível",
         "leads": "139",
-        "cpl": "R$ 44,65",
+        "cpl": "R$ 44,66",
         "mqls": "82",
-        "cpa_cpmql": "R$ 75,69",
+        "cpa_cpmql": "R$ 75,70",
         "vendas": "Não disponível",
         "faturamento": "Não disponível",
         "cac": "Não disponível",
@@ -11078,8 +11078,8 @@
       },
       "comparativos": {
         "7d": {
-          "spend": 3206.26,
-          "impr": 24796.0,
+          "spend": 3206.62,
+          "impr": 24797.0,
           "clicks": 692.0,
           "leads": 76,
           "mqls": 42,
@@ -11088,24 +11088,24 @@
           "cpl": 42.19,
           "convform": 0.1098,
           "txmql": 0.5526,
-          "cpmql": 76.34
+          "cpmql": 76.35
         },
         "14d": {
-          "spend": 7032.49,
-          "impr": 50566.0,
+          "spend": 7032.86,
+          "impr": 50567.0,
           "clicks": 1279.0,
           "leads": 166,
           "mqls": 94,
           "cpm": 139.08,
           "ctr": 0.0253,
-          "cpl": 42.36,
+          "cpl": 42.37,
           "convform": 0.1298,
           "txmql": 0.5663,
-          "cpmql": 74.81
+          "cpmql": 74.82
         },
         "30d": {
-          "spend": 13929.62,
-          "impr": 90593.0,
+          "spend": 13929.98,
+          "impr": 90594.0,
           "clicks": 2057.0,
           "leads": 332,
           "mqls": 192,
@@ -11137,19 +11137,19 @@
           },
           "variacao": {
             "spend": {
-              "atual": 6206.763008600001,
+              "atual": 6207.127187800001,
               "anterior": 4660.3557,
-              "delta_abs": 1546.4073,
-              "delta_pct": 0.3318,
+              "delta_abs": 1546.7715,
+              "delta_pct": 0.3319,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
             },
             "impr": {
-              "atual": 45233.0,
+              "atual": 45234.0,
               "anterior": 33436.0,
-              "delta_abs": 11797.0,
-              "delta_pct": 0.3528,
+              "delta_abs": 11798.0,
+              "delta_pct": 0.3529,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": true
@@ -11182,16 +11182,16 @@
               "material": false
             },
             "cpm": {
-              "atual": 137.21758469701325,
+              "atual": 137.2226021974621,
               "anterior": 139.38137636080873,
-              "delta_abs": -2.1638,
+              "delta_abs": -2.1588,
               "delta_pct": -0.0155,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": false
             },
             "ctr": {
-              "atual": 0.025910286737558862,
+              "atual": 0.025909713931998056,
               "anterior": 0.01797463811460701,
               "delta_abs": 0.0079,
               "delta_pct": 0.4415,
@@ -11200,10 +11200,10 @@
               "material": false
             },
             "cpl": {
-              "atual": 44.65297128489209,
+              "atual": 44.655591279136694,
               "anterior": 37.88907073170732,
-              "delta_abs": 6.7639,
-              "delta_pct": 0.1785,
+              "delta_abs": 6.7665,
+              "delta_pct": 0.1786,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
@@ -11227,10 +11227,10 @@
               "material": true
             },
             "cpmql": {
-              "atual": 75.69223181219513,
+              "atual": 75.69667302195123,
               "anterior": 58.25444625,
-              "delta_abs": 17.4378,
-              "delta_pct": 0.2993,
+              "delta_abs": 17.4422,
+              "delta_pct": 0.2994,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
@@ -11380,14 +11380,14 @@
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-06 | AD01 | CA2"
         },
         {
-          "spend": 39.67,
-          "impr": 121.0,
+          "spend": 40.04,
+          "impr": 122.0,
           "clicks": 2.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 327.87,
-          "ctr": 0.0165,
-          "cpl": 39.67,
+          "cpm": 328.17,
+          "ctr": 0.0164,
+          "cpl": 40.04,
           "convform": 0.5,
           "txmql": 0.0,
           "cpmql": null,
@@ -11813,14 +11813,14 @@
           "conjunto": "01 | AUTO | Interesses | Reteste"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -12415,14 +12415,14 @@
           "anuncio": "ad90_est_MedNexus-noticia-breakingnews"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -13037,16 +13037,16 @@
               "conjunto": "02 | AUTO | Interesses | ad95"
             }
           ],
-          "spend": 149.12,
-          "impr": 1070.0,
+          "spend": 149.49,
+          "impr": 1071.0,
           "clicks": 14.0,
           "leads": 5,
           "mqls": 3,
-          "cpm": 139.36,
+          "cpm": 139.58,
           "ctr": 0.0131,
-          "cpl": 29.82,
+          "cpl": 29.9,
           "txmql": 0.6,
-          "cpmql": 49.71,
+          "cpmql": 49.83,
           "melhor_estrutura": {
             "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
             "conjunto": "01 | AUTO | Interesses | AD95",
@@ -13641,8 +13641,8 @@
       },
       "comparativos": {
         "7d": {
-          "spend": 3206.26,
-          "impr": 24796.0,
+          "spend": 3206.62,
+          "impr": 24797.0,
           "clicks": 692.0,
           "leads": 76,
           "mqls": 42,
@@ -13651,24 +13651,24 @@
           "cpl": 42.19,
           "convform": 0.1098,
           "txmql": 0.5526,
-          "cpmql": 76.34
+          "cpmql": 76.35
         },
         "14d": {
-          "spend": 7032.49,
-          "impr": 50566.0,
+          "spend": 7032.86,
+          "impr": 50567.0,
           "clicks": 1279.0,
           "leads": 166,
           "mqls": 94,
           "cpm": 139.08,
           "ctr": 0.0253,
-          "cpl": 42.36,
+          "cpl": 42.37,
           "convform": 0.1298,
           "txmql": 0.5663,
-          "cpmql": 74.81
+          "cpmql": 74.82
         },
         "30d": {
-          "spend": 13929.62,
-          "impr": 90593.0,
+          "spend": 13929.98,
+          "impr": 90594.0,
           "clicks": 2057.0,
           "leads": 332,
           "mqls": 192,
@@ -15604,8 +15604,8 @@
         "end": "2026-12-11"
       },
       "totais": {
-        "spend": 117720.71,
-        "impr": 1014208.0,
+        "spend": 117721.07,
+        "impr": 1014209.0,
         "clicks": 16471.0,
         "leads": 1304,
         "mqls": 803,
@@ -16386,16 +16386,16 @@
         },
         {
           "d": "2026-12-11",
-          "spend": 422.5,
-          "impr": 3454.0,
+          "spend": 422.87,
+          "impr": 3455.0,
           "clicks": 109.0,
           "leads": 6,
           "mqls": 3,
-          "cpm": 122.32,
-          "ctr": 0.0316,
-          "cpl": 70.42,
+          "cpm": 122.39,
+          "ctr": 0.0315,
+          "cpl": 70.48,
           "txmql": 0.5,
-          "cpmql": 140.83
+          "cpmql": 140.96
         }
       ],
       "nota_saude": {
@@ -16415,7 +16415,7 @@
       "whatsapp_numeros": {
         "periodo_label": "Todo período",
         "periodo_range": "05/01/2026 a 11/12/2026",
-        "gasto": "R$ 117.720,71",
+        "gasto": "R$ 117.721,07",
         "cpm": "R$ 116,07",
         "ctr": "1,6%",
         "connect_rate": "Não disponível",
@@ -16433,8 +16433,8 @@
       },
       "comparativos": {
         "7d": {
-          "spend": 3206.26,
-          "impr": 24796.0,
+          "spend": 3206.62,
+          "impr": 24797.0,
           "clicks": 692.0,
           "leads": 76,
           "mqls": 42,
@@ -16443,24 +16443,24 @@
           "cpl": 42.19,
           "convform": 0.1098,
           "txmql": 0.5526,
-          "cpmql": 76.34
+          "cpmql": 76.35
         },
         "14d": {
-          "spend": 7032.49,
-          "impr": 50566.0,
+          "spend": 7032.86,
+          "impr": 50567.0,
           "clicks": 1279.0,
           "leads": 166,
           "mqls": 94,
           "cpm": 139.08,
           "ctr": 0.0253,
-          "cpl": 42.36,
+          "cpl": 42.37,
           "convform": 0.1298,
           "txmql": 0.5663,
-          "cpmql": 74.81
+          "cpmql": 74.82
         },
         "30d": {
-          "spend": 13929.62,
-          "impr": 90593.0,
+          "spend": 13929.98,
+          "impr": 90594.0,
           "clicks": 2057.0,
           "leads": 332,
           "mqls": 192,
@@ -16492,18 +16492,18 @@
           },
           "variacao": {
             "spend": {
-              "atual": 117720.71016860001,
+              "atual": 117721.07434780001,
               "anterior": 41487.2603222,
-              "delta_abs": 76233.4498,
+              "delta_abs": 76233.814,
               "delta_pct": 1.8375,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
             },
             "impr": {
-              "atual": 1014208.0,
+              "atual": 1014209.0,
               "anterior": 475437.0,
-              "delta_abs": 538771.0,
+              "delta_abs": 538772.0,
               "delta_pct": 1.1332,
               "delta_pp": null,
               "direcao": "melhorou",
@@ -16537,16 +16537,16 @@
               "material": false
             },
             "cpm": {
-              "atual": 116.07156536785354,
+              "atual": 116.07180999951687,
               "anterior": 87.26132026367321,
-              "delta_abs": 28.8102,
+              "delta_abs": 28.8105,
               "delta_pct": 0.3302,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
             },
             "ctr": {
-              "atual": 0.016240258408531584,
+              "atual": 0.016240242395798105,
               "anterior": 0.014290011084539067,
               "delta_abs": 0.002,
               "delta_pct": 0.1365,
@@ -16555,7 +16555,7 @@
               "material": false
             },
             "cpl": {
-              "atual": 90.276618227454,
+              "atual": 90.2768975059816,
               "anterior": null,
               "delta_abs": null,
               "delta_pct": null,
@@ -16582,7 +16582,7 @@
               "material": false
             },
             "cpmql": {
-              "atual": 146.60113346027399,
+              "atual": 146.60158698356165,
               "anterior": null,
               "delta_abs": null,
               "delta_pct": null,
@@ -17505,14 +17505,14 @@
           "campanha": "[VENDA DIRETA] - [MEDNEXUS] - IMAG AD05"
         },
         {
-          "spend": 39.67,
-          "impr": 121.0,
+          "spend": 40.04,
+          "impr": 122.0,
           "clicks": 2.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 327.87,
-          "ctr": 0.0165,
-          "cpl": 39.67,
+          "cpm": 328.17,
+          "ctr": 0.0164,
+          "cpl": 40.04,
           "convform": 0.5,
           "txmql": 0.0,
           "cpmql": null,
@@ -20425,14 +20425,14 @@
           "conjunto": "02 | AUTO | Interesses | AD72"
         },
         {
-          "spend": 17.83,
-          "impr": 37.0,
+          "spend": 18.2,
+          "impr": 38.0,
           "clicks": 1.0,
           "leads": 1,
           "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
           "convform": 1.0,
           "txmql": 0.0,
           "cpmql": null,
@@ -24343,6 +24343,22 @@
           "anuncio": "ad72_vid_MedNexus_pacientes-particulares"
         },
         {
+          "spend": 18.2,
+          "impr": 38.0,
+          "clicks": 1.0,
+          "leads": 1,
+          "mqls": 0,
+          "cpm": 478.88,
+          "ctr": 0.0263,
+          "cpl": 18.2,
+          "convform": 1.0,
+          "txmql": 0.0,
+          "cpmql": null,
+          "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
+          "conjunto": "03 | AUTO | Interesses | ad95",
+          "anuncio": "ad95_est_MedNexus"
+        },
+        {
           "spend": 17.96,
           "impr": 120.0,
           "clicks": 3.0,
@@ -24357,22 +24373,6 @@
           "campanha": "🏆 [VENDA DIRETA] - [MEDNEXUS] - Página Nova",
           "conjunto": "CJ Página Nova",
           "anuncio": "Rodizio 01"
-        },
-        {
-          "spend": 17.83,
-          "impr": 37.0,
-          "clicks": 1.0,
-          "leads": 1,
-          "mqls": 0,
-          "cpm": 481.98,
-          "ctr": 0.027,
-          "cpl": 17.83,
-          "convform": 1.0,
-          "txmql": 0.0,
-          "cpmql": null,
-          "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-          "conjunto": "03 | AUTO | Interesses | ad95",
-          "anuncio": "ad95_est_MedNexus"
         },
         {
           "spend": 17.8,
@@ -27455,16 +27455,16 @@
               "conjunto": "02 | AUTO | Interesses | ad95"
             }
           ],
-          "spend": 149.12,
-          "impr": 1070.0,
+          "spend": 149.49,
+          "impr": 1071.0,
           "clicks": 14.0,
           "leads": 5,
           "mqls": 3,
-          "cpm": 139.36,
+          "cpm": 139.58,
           "ctr": 0.0131,
-          "cpl": 29.82,
+          "cpl": 29.9,
           "txmql": 0.6,
-          "cpmql": 49.71,
+          "cpmql": 49.83,
           "melhor_estrutura": {
             "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
             "conjunto": "01 | AUTO | Interesses | AD95",
