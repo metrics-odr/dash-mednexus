@@ -1,6 +1,6 @@
 {
-  "generated_at": "12/12/2026 05:00",
-  "generated_at_iso": "2026-12-12T05:00:23.599405-03:00",
+  "generated_at": "12/12/2026 05:30",
+  "generated_at_iso": "2026-12-12T05:30:21.158355-03:00",
   "fonte": "Números brutos agregados a partir do funil (mídia paga × Leads) — insumo para a Routine do Claude escrever build/relatorios.json (Insights de Tráfego). Sem interpretação/texto aqui, só aritmética.",
   "params": {
     "tax_factor": 1.13806,
@@ -20,8 +20,8 @@
       },
       "totais": {
         "spend": 0.0,
-        "impr": 0,
-        "clicks": 0,
+        "impr": 0.0,
+        "clicks": 0.0,
         "leads": 0,
         "mqls": 0,
         "cpm": null,
@@ -135,7 +135,7 @@
               "material": true
             },
             "impr": {
-              "atual": 0,
+              "atual": 0.0,
               "anterior": 3457.0,
               "delta_abs": -3457.0,
               "delta_pct": -1.0,
@@ -144,7 +144,7 @@
               "material": true
             },
             "clicks": {
-              "atual": 0,
+              "atual": 0.0,
               "anterior": 109.0,
               "delta_abs": -109.0,
               "delta_pct": -1.0,
@@ -15601,7 +15601,7 @@
       "label": "Todo período",
       "range": {
         "start": "2026-01-05",
-        "end": "2026-12-11"
+        "end": "2026-12-12"
       },
       "totais": {
         "spend": 117722.44,
@@ -16414,7 +16414,7 @@
       },
       "whatsapp_numeros": {
         "periodo_label": "Todo período",
-        "periodo_range": "05/01/2026 a 11/12/2026",
+        "periodo_range": "05/01/2026 a 12/12/2026",
         "gasto": "R$ 117.722,44",
         "cpm": "R$ 116,07",
         "ctr": "1,6%",
@@ -16474,16 +16474,16 @@
         "periodo_anterior": {
           "range": {
             "start": "2026-01-05",
-            "end": "2026-06-23"
+            "end": "2026-06-24"
           },
           "metodo": "metade mais antiga do histórico vs. metade mais recente",
           "totais": {
-            "spend": 41487.26,
-            "impr": 475437.0,
-            "clicks": 6794.0,
+            "spend": 41948.39,
+            "impr": 479154.0,
+            "clicks": 6829.0,
             "leads": 0,
             "mqls": 0,
-            "cpm": 87.26,
+            "cpm": 87.55,
             "ctr": 0.0143,
             "cpl": null,
             "convform": 0.0,
@@ -16493,27 +16493,27 @@
           "variacao": {
             "spend": {
               "atual": 117722.44001980001,
-              "anterior": 41487.2603222,
-              "delta_abs": 76235.1797,
-              "delta_pct": 1.8376,
+              "anterior": 41948.3908536,
+              "delta_abs": 75774.0492,
+              "delta_pct": 1.8064,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
             },
             "impr": {
               "atual": 1014211.0,
-              "anterior": 475437.0,
-              "delta_abs": 538774.0,
-              "delta_pct": 1.1332,
+              "anterior": 479154.0,
+              "delta_abs": 535057.0,
+              "delta_pct": 1.1167,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": true
             },
             "clicks": {
               "atual": 16471.0,
-              "anterior": 6794.0,
-              "delta_abs": 9677.0,
-              "delta_pct": 1.4243,
+              "anterior": 6829.0,
+              "delta_abs": 9642.0,
+              "delta_pct": 1.4119,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": true
@@ -16538,18 +16538,18 @@
             },
             "cpm": {
               "atual": 116.07292764503639,
-              "anterior": 87.26132026367321,
-              "delta_abs": 28.8116,
-              "delta_pct": 0.3302,
+              "anterior": 87.54678214853679,
+              "delta_abs": 28.5261,
+              "delta_pct": 0.3258,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
             },
             "ctr": {
               "atual": 0.01624021037042588,
-              "anterior": 0.014290011084539067,
+              "anterior": 0.014252202840840314,
               "delta_abs": 0.002,
-              "delta_pct": 0.1365,
+              "delta_pct": 0.1395,
               "delta_pp": 0.2,
               "direcao": "melhorou",
               "material": false
