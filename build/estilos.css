@@ -273,6 +273,19 @@
     table.dt.dt-fit th, table.dt.dt-fit td{white-space:nowrap !important; padding:6px 8px}
     table.dt.dt-fit td.dim{white-space:nowrap !important}
     table.dt.dt-fit col{width:auto !important}
+    /* Mobile: colunas mais largas (valor inteiro visível, sem reticências) e scroll
+       lateral no .tbl-wrap, com Data · Dia · Gasto (as 3 primeiras) fixas à esquerda. */
+    table.dt.dt-fit{width:max-content !important; min-width:100%}
+    table.dt.dt-fit th, table.dt.dt-fit td{min-width:92px; padding:8px 10px; font-size:12px; overflow:visible; text-overflow:clip}
+    table.dt.dt-fit th:nth-child(-n+3), table.dt.dt-fit td:nth-child(-n+3){position:sticky; background-color:var(--surface)}
+    table.dt.dt-fit th:nth-child(1), table.dt.dt-fit td:nth-child(1){left:0; min-width:88px; width:88px}
+    table.dt.dt-fit th:nth-child(2), table.dt.dt-fit td:nth-child(2){left:88px; min-width:56px; width:56px}
+    table.dt.dt-fit th:nth-child(3), table.dt.dt-fit td:nth-child(3){left:144px; min-width:100px; width:100px; border-right:1px solid var(--border); box-shadow:2px 0 4px -2px rgba(0,0,0,.25)}
+    table.dt.dt-fit td:nth-child(-n+3){z-index:2}
+    table.dt.dt-fit thead th:nth-child(-n+3){z-index:5; background-color:var(--thead)}
+    table.dt.dt-fit tfoot td:nth-child(-n+3){z-index:4; background-color:var(--tfoot)}
+    table.dt.dt-fit tbody tr:hover td:nth-child(-n+3){background-color:var(--row-hover)}
+    table.dt.dt-fit tbody tr.sel td:nth-child(-n+3){background-color:var(--selected)}
   }
 
   /* ============================ ABA RELATÓRIO ============================ */

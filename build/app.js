@@ -216,7 +216,9 @@ function renderTable(cfg){
       if(c.heat && ext[c.key]){ const h=heat(v,ext[c.key][0],ext[c.key][1],c.heat,c.heatInv);
         // célula travada precisa de fundo OPACO (senão o miolo aparece por baixo ao rolar):
         // o heat (translúcido) vira gradiente por cima da cor da superfície
-        bg=c.band?`background-image:linear-gradient(${h},${h});`:`background:${h};`; }
+        // tabela "fit" no mobile: Gasto fica sticky (CSS) -> também precisa de fundo opaco
+        const stkMob=fit&&c.key==='gasto'&&window.matchMedia('(max-width:900px)').matches;
+        bg=(c.band||stkMob)?`background-image:linear-gradient(${h},${h});`:`background:${h};`; }
       const cls=(c.type==='dim'?'dim':'')+(c.cls&&c.cls(r)?' '+c.cls(r):'')+stkCls(c,i)+edgeCls(i);
       const ttl=c.type==='html'?'':` title="${esc(fmtStd(c.type,v))}"`;
       const inner=fmt(c.type,v);
