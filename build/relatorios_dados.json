@@ -1,6 +1,6 @@
 {
-  "generated_at": "21/12/2026 10:00",
-  "generated_at_iso": "2026-12-21T10:00:29.981984-03:00",
+  "generated_at": "21/12/2026 10:30",
+  "generated_at_iso": "2026-12-21T10:30:45.122912-03:00",
   "fonte": "Números brutos agregados a partir do funil (mídia paga × Leads) — insumo para a Routine do Claude escrever build/relatorios.json (Insights de Tráfego). Sem interpretação/texto aqui, só aritmética.",
   "params": {
     "tax_factor": 1.13806,
@@ -20,8 +20,8 @@
       },
       "totais": {
         "spend": 0.0,
-        "impr": 0,
-        "clicks": 0,
+        "impr": 0.0,
+        "clicks": 0.0,
         "leads": 0,
         "mqls": 0,
         "cpm": null,
@@ -135,18 +135,18 @@
               "material": false
             },
             "impr": {
-              "atual": 0,
+              "atual": 0.0,
               "anterior": 0,
-              "delta_abs": 0,
+              "delta_abs": 0.0,
               "delta_pct": null,
               "delta_pp": null,
               "direcao": "estavel",
               "material": false
             },
             "clicks": {
-              "atual": 0,
+              "atual": 0.0,
               "anterior": 0,
-              "delta_abs": 0,
+              "delta_abs": 0.0,
               "delta_pct": null,
               "delta_pp": null,
               "direcao": "estavel",
@@ -1085,7 +1085,7 @@
           "txmql": 0.0,
           "cpmql": null,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95"
+          "conjunto": "01 | AUTO | Interesses | ad95"
         },
         {
           "spend": 104.95,
@@ -1130,7 +1130,7 @@
           "txmql": null,
           "cpmql": null,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95"
+          "conjunto": "01 | AUTO | Interesses | ad95"
         },
         {
           "spend": 37.53,
@@ -1270,7 +1270,7 @@
           "txmql": 0.0,
           "cpmql": null,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95",
+          "conjunto": "01 | AUTO | Interesses | ad95",
           "anuncio": "ad95_est_MedNexus"
         },
         {
@@ -1302,7 +1302,7 @@
           "txmql": null,
           "cpmql": null,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95",
+          "conjunto": "01 | AUTO | Interesses | ad95",
           "anuncio": "ad95_est_MedNexus"
         },
         {
@@ -1605,7 +1605,7 @@
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-              "conjunto": "01 | AUTO | Interesses | AD95"
+              "conjunto": "01 | AUTO | Interesses | ad95"
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
@@ -1613,7 +1613,7 @@
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-              "conjunto": "01 | AUTO | Interesses | AD95"
+              "conjunto": "01 | AUTO | Interesses | ad95"
             }
           ],
           "spend": 546.39,
@@ -2472,7 +2472,7 @@
           "txmql": 0.3846,
           "cpmql": 59.68,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95"
+          "conjunto": "01 | AUTO | Interesses | ad95"
         },
         {
           "spend": 232.61,
@@ -2667,7 +2667,7 @@
           "txmql": null,
           "cpmql": null,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95"
+          "conjunto": "01 | AUTO | Interesses | ad95"
         },
         {
           "spend": 91.53,
@@ -2971,7 +2971,7 @@
           "txmql": 0.3846,
           "cpmql": 59.68,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95",
+          "conjunto": "01 | AUTO | Interesses | ad95",
           "anuncio": "ad95_est_MedNexus"
         },
         {
@@ -3179,7 +3179,7 @@
           "txmql": null,
           "cpmql": null,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95",
+          "conjunto": "01 | AUTO | Interesses | ad95",
           "anuncio": "ad95_est_MedNexus"
         },
         {
@@ -3764,7 +3764,7 @@
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-              "conjunto": "01 | AUTO | Interesses | AD95"
+              "conjunto": "01 | AUTO | Interesses | ad95"
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
@@ -3772,7 +3772,7 @@
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-              "conjunto": "01 | AUTO | Interesses | AD95"
+              "conjunto": "01 | AUTO | Interesses | ad95"
             }
           ],
           "spend": 837.72,
@@ -3787,7 +3787,7 @@
           "cpmql": 76.16,
           "melhor_estrutura": {
             "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-            "conjunto": "01 | AUTO | Interesses | AD95",
+            "conjunto": "01 | AUTO | Interesses | ad95",
             "cpmql": 59.68
           },
           "pior_estrutura": {
@@ -5198,7 +5198,7 @@
           "txmql": 0.3846,
           "cpmql": 59.68,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95"
+          "conjunto": "01 | AUTO | Interesses | ad95"
         },
         {
           "spend": 252.97,
@@ -5318,7 +5318,7 @@
           "txmql": null,
           "cpmql": null,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95"
+          "conjunto": "01 | AUTO | Interesses | ad95"
         },
         {
           "spend": 91.53,
@@ -5817,7 +5817,7 @@
           "txmql": 0.3846,
           "cpmql": 59.68,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95",
+          "conjunto": "01 | AUTO | Interesses | ad95",
           "anuncio": "ad95_est_MedNexus"
         },
         {
@@ -6009,7 +6009,7 @@
           "txmql": null,
           "cpmql": null,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95",
+          "conjunto": "01 | AUTO | Interesses | ad95",
           "anuncio": "ad95_est_MedNexus"
         },
         {
@@ -6624,7 +6624,7 @@
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-              "conjunto": "01 | AUTO | Interesses | AD95"
+              "conjunto": "01 | AUTO | Interesses | ad95"
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
@@ -6632,7 +6632,7 @@
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-              "conjunto": "01 | AUTO | Interesses | AD95"
+              "conjunto": "01 | AUTO | Interesses | ad95"
             }
           ],
           "spend": 837.72,
@@ -6647,7 +6647,7 @@
           "cpmql": 76.16,
           "melhor_estrutura": {
             "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-            "conjunto": "01 | AUTO | Interesses | AD95",
+            "conjunto": "01 | AUTO | Interesses | ad95",
             "cpmql": 59.68
           },
           "pior_estrutura": {
@@ -7879,7 +7879,7 @@
           "txmql": 0.3846,
           "cpmql": 59.68,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95"
+          "conjunto": "01 | AUTO | Interesses | ad95"
         },
         {
           "spend": 266.06,
@@ -8089,7 +8089,7 @@
           "txmql": null,
           "cpmql": null,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95"
+          "conjunto": "01 | AUTO | Interesses | ad95"
         },
         {
           "spend": 91.53,
@@ -8431,7 +8431,7 @@
           "txmql": 0.3846,
           "cpmql": 59.68,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95",
+          "conjunto": "01 | AUTO | Interesses | ad95",
           "anuncio": "ad95_est_MedNexus"
         },
         {
@@ -8687,7 +8687,7 @@
           "txmql": null,
           "cpmql": null,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95",
+          "conjunto": "01 | AUTO | Interesses | ad95",
           "anuncio": "ad95_est_MedNexus"
         },
         {
@@ -9216,7 +9216,7 @@
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-              "conjunto": "01 | AUTO | Interesses | AD95"
+              "conjunto": "01 | AUTO | Interesses | ad95"
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
@@ -9224,7 +9224,7 @@
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-              "conjunto": "01 | AUTO | Interesses | AD95"
+              "conjunto": "01 | AUTO | Interesses | ad95"
             }
           ],
           "spend": 837.72,
@@ -9239,7 +9239,7 @@
           "cpmql": 76.16,
           "melhor_estrutura": {
             "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-            "conjunto": "01 | AUTO | Interesses | AD95",
+            "conjunto": "01 | AUTO | Interesses | ad95",
             "cpmql": 59.68
           },
           "pior_estrutura": {
@@ -15316,7 +15316,7 @@
           "txmql": 0.3846,
           "cpmql": 59.68,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95"
+          "conjunto": "01 | AUTO | Interesses | ad95"
         },
         {
           "spend": 292.54,
@@ -16216,7 +16216,7 @@
           "txmql": null,
           "cpmql": null,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95"
+          "conjunto": "01 | AUTO | Interesses | ad95"
         },
         {
           "spend": 101.48,
@@ -18632,7 +18632,7 @@
           "txmql": 0.3846,
           "cpmql": 59.68,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95",
+          "conjunto": "01 | AUTO | Interesses | ad95",
           "anuncio": "ad95_est_MedNexus"
         },
         {
@@ -19752,7 +19752,7 @@
           "txmql": null,
           "cpmql": null,
           "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-          "conjunto": "01 | AUTO | Interesses | AD95",
+          "conjunto": "01 | AUTO | Interesses | ad95",
           "anuncio": "ad95_est_MedNexus"
         },
         {
@@ -22743,7 +22743,7 @@
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-              "conjunto": "01 | AUTO | Interesses | AD95"
+              "conjunto": "01 | AUTO | Interesses | ad95"
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
@@ -22751,7 +22751,7 @@
             },
             {
               "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | PURCHASE | CBO | 2026-12-11 | Escala IA | AD95 | CA2",
-              "conjunto": "01 | AUTO | Interesses | AD95"
+              "conjunto": "01 | AUTO | Interesses | ad95"
             }
           ],
           "spend": 837.72,
@@ -22766,7 +22766,7 @@
           "cpmql": 76.16,
           "melhor_estrutura": {
             "campanha": "MEDNEXUS | E6-VEN | P2-FRIO | CONV | LEAD-ADS | ABO | 2026-11-17 | Teste de Ads | CA2",
-            "conjunto": "01 | AUTO | Interesses | AD95",
+            "conjunto": "01 | AUTO | Interesses | ad95",
             "cpmql": 59.68
           },
           "pior_estrutura": {
