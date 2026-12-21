@@ -1,6 +1,6 @@
 {
-  "generated_at": "21/12/2026 09:30",
-  "generated_at_iso": "2026-12-21T09:30:28.099726-03:00",
+  "generated_at": "21/12/2026 10:00",
+  "generated_at_iso": "2026-12-21T10:00:29.981984-03:00",
   "fonte": "Números brutos agregados a partir do funil (mídia paga × Leads) — insumo para a Routine do Claude escrever build/relatorios.json (Insights de Tráfego). Sem interpretação/texto aqui, só aritmética.",
   "params": {
     "tax_factor": 1.13806,
@@ -12011,7 +12011,7 @@
       "label": "Todo período",
       "range": {
         "start": "2026-01-05",
-        "end": "2026-12-19"
+        "end": "2026-12-21"
       },
       "totais": {
         "spend": 119503.78,
@@ -12824,7 +12824,7 @@
       },
       "whatsapp_numeros": {
         "periodo_label": "Todo período",
-        "periodo_range": "05/01/2026 a 19/12/2026",
+        "periodo_range": "05/01/2026 a 21/12/2026",
         "gasto": "R$ 119.503,78",
         "cpm": "R$ 114,30",
         "ctr": "1,7%",
@@ -12884,16 +12884,16 @@
         "periodo_anterior": {
           "range": {
             "start": "2026-01-05",
-            "end": "2026-06-27"
+            "end": "2026-06-28"
           },
           "metodo": "metade mais antiga do histórico vs. metade mais recente",
           "totais": {
-            "spend": 42821.56,
-            "impr": 486985.0,
-            "clicks": 6906.0,
+            "spend": 43091.04,
+            "impr": 489002.0,
+            "clicks": 6935.0,
             "leads": 0,
             "mqls": 0,
-            "cpm": 87.93,
+            "cpm": 88.12,
             "ctr": 0.0142,
             "cpl": null,
             "convform": 0.0,
@@ -12903,27 +12903,27 @@
           "variacao": {
             "spend": {
               "atual": 119503.77705420002,
-              "anterior": 42821.55600800001,
-              "delta_abs": 76682.221,
-              "delta_pct": 1.7907,
+              "anterior": 43091.0372354,
+              "delta_abs": 76412.7398,
+              "delta_pct": 1.7733,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
             },
             "impr": {
               "atual": 1045541.0,
-              "anterior": 486985.0,
-              "delta_abs": 558556.0,
-              "delta_pct": 1.147,
+              "anterior": 489002.0,
+              "delta_abs": 556539.0,
+              "delta_pct": 1.1381,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": true
             },
             "clicks": {
               "atual": 18010.0,
-              "anterior": 6906.0,
-              "delta_abs": 11104.0,
-              "delta_pct": 1.6079,
+              "anterior": 6935.0,
+              "delta_abs": 11075.0,
+              "delta_pct": 1.597,
               "delta_pp": null,
               "direcao": "melhorou",
               "material": true
@@ -12948,18 +12948,18 @@
             },
             "cpm": {
               "atual": 114.29850867082212,
-              "anterior": 87.93198149429655,
-              "delta_abs": 26.3665,
-              "delta_pct": 0.2999,
+              "anterior": 88.1203701322285,
+              "delta_abs": 26.1781,
+              "delta_pct": 0.2971,
               "delta_pp": null,
               "direcao": "piorou",
               "material": true
             },
             "ctr": {
               "atual": 0.017225532045132615,
-              "anterior": 0.014181134942554699,
+              "anterior": 0.014181946086110076,
               "delta_abs": 0.003,
-              "delta_pct": 0.2147,
+              "delta_pct": 0.2146,
               "delta_pp": 0.3,
               "direcao": "melhorou",
               "material": false
